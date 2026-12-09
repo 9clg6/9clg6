@@ -1,51 +1,37 @@
-# Clément Guyon-Buscher
-
-> *"Clean code, bold ideas, and zero fear of the unknown."*
+<picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"><img src="banner-light.svg" alt="Clément Guyon-Buscher, Lead AI Engineer at LINAGORA and founder of iciArtisan" width="100%"></picture>
 
 
----
+I build AI agents and the apps around them at [LINAGORA](https://linagora.com): assistants on [Twake](https://twake.app), MCP servers, and the Matrix and mail stack they talk to. On the side, I run [iciArtisan](https://ici-artisan.fr).
 
-## 🧑‍💻 About Me :
-- 🎓 **Degrees**: Computer Science & Software Engineering, Master Degree
-- 📱 **Current Role**: Lead AI Engineer for Linagora - PARIS(France)
-- 🛠️ **Main Stack**: `Anthropic` • `OpenAI` • `TypeSafe(Jev)` • `LangGraph` • `React` • `Flutter` • `Dart` more
+### About me
 
-<img width="800" height="600" alt="Post Linagora" src="https://github.com/user-attachments/assets/53c8f8b5-48fc-4626-aabb-2764a5f9b0af" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="about-dark.svg"><img src="about-light.svg" alt="Education: master's degree in computer science and software engineering. AI: Anthropic, OpenAI, LangGraph, MCP, RAG, MLX. Stack: TypeScript, React, Flutter, Dart, Python, Rust. Also: Matrix, LiveKit, WebRTC, JMAP. Languages: French, English." width="100%"></picture>
 
----
-## 🏦 My close-source startups :
+### Open source
 
-- **👷 [iciArtisan](https://ici-artisan.fr)** – **500 active users** ; find a handyman easily like Doctolib, 470.000 handymen referenced
-- **🧙 [Unveel](https://www.unveel.fr/)** prompt the informations you need about prospect and we give you a fresh list
+<p>
+  <a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-twake-dark.svg"><img src="oss-twake-light.svg" alt="linagora/twake-on-matrix: merged pull requests" width="49%"></picture></a>
+  <a href="https://github.com/apache/james-project/pull/3249"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-james-dark.svg"><img src="oss-james-light.svg" alt="apache/james-project#3249: JMAP Web Push, VAPID and browser support" width="49%"></picture></a>
+  <a href="https://github.com/matrix-org/matrix-js-sdk/pull/5613"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-matrix-dark.svg"><img src="oss-matrix-light.svg" alt="matrix-org/matrix-js-sdk#5613: add CryptoApi.setDeviceBlocked" width="49%"></picture></a>
+  <a href="https://github.com/linto-ai/meet/pull/6"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-linto-dark.svg"><img src="oss-linto-light.svg" alt="linto-ai/meet#6: LiveKit tokens for delegated users" width="49%"></picture></a>
+</p>
 
----
+### Startups
 
-## 🏦 My open-source startups :
-- **📝 [Beedle](https://github.com/9clg6/Beedle)**, transforms your veille's screenshots to reviewable notes that sends you notifications
-- **🧠 [Welly](https://github.com/9clg6/Welly)**, 3 good things in your day, 3 reasons why it happened, to improve your wellness
-- **🎤 [iciTranscript](https://github.com/9clg6/iciTranscript)**, transcription tool to improve your english, take meetings-note and translate in live
-- **🕸️ [defluance](https://github.com/9clg6/defluance)**, specs, decisions and issues as one linked graph, for your team and your AI agents (RAG with cited answers + MCP server)
-- **🩷 [Pinkall](https://www.pinkall.app/)** Cold / Sales call live-coach with statistics
+- **[iciArtisan](https://ici-artisan.fr)**: find a handyman like you book a doctor. 470,000 handymen listed, 500 active users.
+- **[Unveel](https://www.unveel.fr/)**: describe the prospects you want, get a fresh list.
+- **[Pinkall](https://www.pinkall.app/)**: live coach and statistics for cold and sales calls.
 
----
+### Side projects
 
-## 📂 Featured Projects I worked on :
+- **[defluance](https://github.com/9clg6/defluance)**: specs, decisions and issues as one linked graph, for your team and your AI agents (RAG with cited answers, MCP server).
+- **[nemotron-diar-mlx](https://github.com/9clg6/nemotron-diar-mlx)**: NVIDIA Nemotron diarization on Apple Silicon, ~140× real time, offline and live.
+- **[twake-chat-macos-rust](https://github.com/9clg6/twake-chat-macos-rust)**: native macOS client for Twake Chat, in Rust and GPUI.
+- **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
+- **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
 
-- **💬 [Twake Chat (open-source)](https://github.com/linagora/twake-on-matrix/)** – Flutter ; Chat application based on Matrix Protocol
-- **🔐 [Protected](https://www.protected.eu/)** – **150,000+ customers** ; Flutter ; Web security startup for individuals
-- **📚 [Marcel](https://www.marcel-lit.fr/)** – Flutter ; Meeting app for book readers
-- **🚌 [Tootbus](https://apps.apple.com/fr/app/tootbus-city-guide/id1539663642)** – Flutter ; Realtime Geolocation Tourist bus companion app with live bus tracking, ticket booking, and multi-language support.
-- **🍽️ [Kady](https://apps.apple.com/fr/app/kady-golf-carte-de-score-whs/id1498481164)** – **320,000+ users** ; Flutter ; Golf companion, create ranked games, manage your game, scores, friends...
-- **📰 [Alternatives Économiques](https://apps.apple.com/fr/app/alternatives-economiques/id588977961)** – Flutter ; News & magazine app offering articles, subscriptions, and bookmarking, optimized for performance.
+### Activity
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg"><img src="stats-light.svg" alt="Last 12 months on GitHub: contributions, commits, pull requests and code reviews" width="100%"></picture>
 
-## 🌍 Open-source projects I contributed :
-- **📧 [Apache James](https://github.com/apache/james-project)** – Java ; Mail server (SMTP, IMAP, JMAP) — [JMAP Web Push: VAPID (RFC 9749) & browser support](https://github.com/apache/james-project/pull/3249)
-- **🔐 [matrix-js-sdk](https://github.com/matrix-org/matrix-js-sdk)** – TypeScript ; Matrix Client-Server SDK — [Add `CryptoApi.setDeviceBlocked`](https://github.com/matrix-org/matrix-js-sdk/pull/5613)
-- **🏠 [Synapse](https://github.com/element-hq/synapse)** – Python ; Matrix homeserver — [Send a room down sliding sync again once its partial state is resolved](https://github.com/element-hq/synapse/pull/20484)
-- **🎥 [La Suite Meet](https://github.com/suitenumerique/meet)** – Python ; French government's video conferencing app powered by LiveKit — [Mint LiveKit tokens for delegated users in the external API](https://github.com/suitenumerique/meet/pull/1796)
-- **🎙️ [LinTO Meet](https://github.com/linto-ai/meet)** – Python ; LinTO's video conferencing app powered by LiveKit — [LiveKit tokens for delegated users in the external API](https://github.com/linto-ai/meet/pull/6) • [`/embed/<uuid>`: room joined with a token given by the host page](https://github.com/linto-ai/meet/pull/16) • [Meet as the service of a Cozy intent](https://github.com/linto-ai/meet/pull/18)
-- **📞 [Telnyx Flutter Voice SDK](https://github.com/team-telnyx/flutter-voice-sdk)** – Flutter ; WebRTC / SIP voice SDK — [macOS: wait for WebRTC trickle ICE completion](https://github.com/team-telnyx/flutter-voice-sdk/pull/298) • [macOS: add a supported voice integration path](https://github.com/team-telnyx/flutter-voice-sdk/pull/299)
-- **🗣️ [nemotron-diar-mlx](https://github.com/9clg6/nemotron-diar-mlx)** – Python / MLX ; Port of [NVIDIA Nemotron 3 Diarization](https://huggingface.co/nvidia/Nemotron-3-Diarization) to Apple Silicon — "who spoke when" on-device on any Mac, ~140× real time, offline & live streaming
-- **🦀 [twake-chat-macos-rust](https://github.com/9clg6/twake-chat-macos-rust)** – Rust / GPUI ; Native macOS client for Twake Chat (Matrix), no Electron
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=9clg6&date_format=M%20j%5B%2C%20Y%5D&card_width=880&border_radius=10&background=0D1117&border=30363D&stroke=30363D&ring=FB923C&fire=FB923C&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=FB923C&sideLabels=9198A1&dates=7D8590"><img src="https://streak-stats.demolab.com/?user=9clg6&date_format=M%20j%5B%2C%20Y%5D&card_width=880&border_radius=10&background=FFFFFF&border=D1D9E0&stroke=D1D9E0&ring=EA580C&fire=EA580C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=EA580C&sideLabels=59636E&dates=59636E" alt="GitHub contribution streak" width="100%"></picture>

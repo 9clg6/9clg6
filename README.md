@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,204 contributions, 2,062 commits, 1,810 pull requests, 318 code reviews." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,207 contributions, 2,064 commits, 1,811 pull requests, 318 code reviews." width="100%"></picture>
 
 <p align="center"><samp>
 <a href="https://ici-artisan.fr">iciartisan</a> ·
@@ -19,7 +19,7 @@ I build fully agentic tools with AI at their core: agentic workflows, AI process
 
 ### Open source
 
-<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix. 1,205 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix. 1,206 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
 <a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix. 209 merged pull requests by 9clg6. Language: Dart." width="100%"></picture></a>
 
 Also merged upstream: [Apache James #3249](https://github.com/apache/james-project/pull/3249) (JMAP Web Push), [matrix-js-sdk #5613](https://github.com/matrix-org/matrix-js-sdk/pull/5613) (`setDeviceBlocked`), [LinTO Meet #6](https://github.com/linto-ai/meet/pull/6) (LiveKit tokens for delegated users).

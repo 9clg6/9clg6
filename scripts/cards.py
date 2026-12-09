@@ -15,7 +15,7 @@ LIGHT = {
     "#6d28d9\" stop-opacity=\"0.35": "#ddd6fe\" stop-opacity=\"0.9",
     "#fb923c": "#ea580c",
 }
-LANG_COLOR = {"Dart": "#00B4AB", "Java": "#b07219", "TypeScript": "#3178c6", "Python": "#3572A5"}
+LANG_COLOR = {"JavaScript": "#f1e05a", "Dart": "#00B4AB", "Java": "#b07219", "TypeScript": "#3178c6", "Python": "#3572A5"}
 
 NAME = "Clément Guyon-Buscher"
 TAGLINE = "Lead AI Engineer at LINAGORA · founder of iciArtisan"
@@ -34,8 +34,8 @@ CARDS = [
      "#3249", "JMAP Web Push: VAPID and browser support"),
     ("oss-matrix", "matrix-org/matrix-js-sdk", "Matrix Client-Server SDK for JavaScript.",
      "#5613", "Add CryptoApi.setDeviceBlocked"),
-    ("oss-linto", "linto-ai/meet", "LinTO's video conferencing app, powered by LiveKit.",
-     "#6", "LiveKit tokens for delegated users"),
+    ("oss-space", "linagora/twake-space-chat", "Twake Chat for the web, in React and TypeScript.",
+     "merged", "merged pull requests"),
 ]
 
 

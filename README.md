@@ -34,4 +34,4 @@ I build AI agents and the apps around them at [LINAGORA](https://linagora.com): 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg"><img src="stats-light.svg" alt="Last 12 months on GitHub: contributions, commits, pull requests and code reviews" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=9clg6&date_format=M%20j%5B%2C%20Y%5D&card_width=880&border_radius=10&background=0D1117&border=30363D&stroke=30363D&ring=FB923C&fire=FB923C&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=FB923C&sideLabels=9198A1&dates=7D8590"><img src="https://streak-stats.demolab.com/?user=9clg6&date_format=M%20j%5B%2C%20Y%5D&card_width=880&border_radius=10&background=FFFFFF&border=D1D9E0&stroke=D1D9E0&ring=EA580C&fire=EA580C&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=EA580C&sideLabels=59636E&dates=59636E" alt="GitHub contribution streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub contribution streak" width="100%"></picture>

@@ -22,11 +22,13 @@ jobs:
         run: python3 scripts/stats.py
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+      - name: Copy the streak card
+        run: sh scripts/streak.sh
       - name: Commit when they changed
         run: |
-          git diff --quiet stats-dark.svg stats-light.svg && exit 0
+          git diff --quiet -- '*.svg' && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats-dark.svg stats-light.svg
+          git add stats-*.svg streak-*.svg
           git commit -m "Refresh stats"
           git push

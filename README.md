@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="whoami: Clément Guyon-Buscher, Lead AI Engineer at LINAGORA in Paris, founder of iciArtisan, Unveel and Pinkall. Builds AI agents, MCP servers, RAG and on-device ML. Contributions, commits, pull requests and reviews over the last 12 months." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: AI agents, MCP servers, RAG, on-device ML. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,204 contributions, 2,062 commits, 1,810 pull requests, 318 code reviews." width="100%"></picture>
 
 <p align="center"><samp>
 <a href="https://ici-artisan.fr">iciartisan</a> ·
@@ -11,16 +11,16 @@ I lead AI at [LINAGORA](https://linagora.com), where I build [Twake Harness](htt
 
 ### AI
 
-<a href="https://github.com/linagora/twake-harness/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-harness-dark.svg"><img src="ai-harness-light.svg" alt="linagora/twake-harness: One personal AI agent per user across Mail, Calendar, Drive and Chat" width="100%"></picture></a>
-<a href="https://github.com/9clg6/oats"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-oats-dark.svg"><img src="ai-oats-light.svg" alt="9clg6/oats: Meeting notes for macOS: on-device transcription, speakers, summaries" width="100%"></picture></a>
-<a href="https://github.com/9clg6/nemotron-diar-mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-nemotron-dark.svg"><img src="ai-nemotron-light.svg" alt="9clg6/nemotron-diar-mlx: NVIDIA Nemotron diarization on Apple Silicon, ~140× real time" width="100%"></picture></a>
-<a href="https://github.com/9clg6/defluance"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-defluance-dark.svg"><img src="ai-defluance-light.svg" alt="9clg6/defluance: Specs and decisions as a graph for teams and agents: RAG + MCP" width="100%"></picture></a>
-<a href="https://github.com/9clg6/sync-claude-code-token-in-open-code"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-token-dark.svg"><img src="ai-token-light.svg" alt="9clg6/sync-claude-code-token-in-open-code: Reuse your Claude Code login in OpenCode" width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-harness/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-harness-dark.svg"><img src="ai-harness-light.svg" alt="linagora/twake-harness: One personal AI agent per user across Mail, Calendar, Drive and Chat. 22 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
+<a href="https://github.com/9clg6/oats"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-oats-dark.svg"><img src="ai-oats-light.svg" alt="9clg6/oats: Meeting notes for macOS: on-device transcription, speakers, summaries. Language: Dart." width="100%"></picture></a>
+<a href="https://github.com/9clg6/nemotron-diar-mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-nemotron-dark.svg"><img src="ai-nemotron-light.svg" alt="9clg6/nemotron-diar-mlx: NVIDIA Nemotron diarization on Apple Silicon, ~140× real time. Language: Python." width="100%"></picture></a>
+<a href="https://github.com/9clg6/defluance"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-defluance-dark.svg"><img src="ai-defluance-light.svg" alt="9clg6/defluance: Specs and decisions as a graph for teams and agents: RAG + MCP. Language: TypeScript." width="100%"></picture></a>
+<a href="https://github.com/9clg6/sync-claude-code-token-in-open-code"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-token-dark.svg"><img src="ai-token-light.svg" alt="9clg6/sync-claude-code-token-in-open-code: Reuse your Claude Code login in OpenCode. 40 stars. Language: PowerShell." width="100%"></picture></a>
 
 ### Open source
 
-<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix" width="100%"></picture></a>
-<a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix" width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix. 1,205 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix. 209 merged pull requests by 9clg6. Language: Dart." width="100%"></picture></a>
 
 Also merged upstream: [Apache James #3249](https://github.com/apache/james-project/pull/3249) (JMAP Web Push), [matrix-js-sdk #5613](https://github.com/matrix-org/matrix-js-sdk/pull/5613) (`setDeviceBlocked`), [LinTO Meet #6](https://github.com/linto-ai/meet/pull/6) (LiveKit tokens for delegated users).
 
@@ -36,4 +36,4 @@ Also merged upstream: [Apache James #3249](https://github.com/apache/james-proje
 - 🎤 **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
 - 📝 **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub contribution streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 5,538 total contributions (Jan 28, 2021 - Present). Current streak: 3 days (Dec 7 - Dec 9). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>

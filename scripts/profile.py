@@ -1,6 +1,7 @@
 """Renders the profile SVGs (identity card and project rows), dark and light, from live GitHub data."""
 import json
 import os
+import re
 import urllib.request
 from html import escape
 
@@ -119,6 +120,42 @@ def row(i, repo, blurb, metric, data):
     return svg(64, body)
 
 
+def alts(data):
+    """Plain-text twin of every image, so people on screen readers and AI agents read the same facts."""
+    c = data["viewer"]["contributionsCollection"]
+    card = ". ".join(f"{key.capitalize()}: {value}" for key, value in IDENTITY) + (
+        f'. Last 12 months on GitHub: {c["contributionCalendar"]["totalContributions"]:,} contributions, '
+        f'{c["totalCommitContributions"]:,} commits, {c["totalPullRequestContributions"]:,} pull requests, '
+        f'{c["totalPullRequestReviewContributions"]:,} code reviews.')
+    out = {"card": card}
+    for i, (name, repo, blurb, metric) in enumerate(AI + OSS):
+        info = data[f"r{i}"]
+        facts = [f"{repo}: {blurb}."]
+        if metric == "merged":
+            facts.append(f'{data[f"m{i}"]["issueCount"]:,} merged pull requests by {USER}.')
+        elif info["stargazerCount"] >= 10:
+            facts.append(f'{info["stargazerCount"]:,} stars.')
+        if info["primaryLanguage"]:
+            facts.append(f'Language: {info["primaryLanguage"]["name"]}.')
+        out[name] = " ".join(facts)
+    # The streak card comes from scripts/streak.sh, which runs first; read its numbers back as text.
+    s = [t.strip() for t in re.findall(r"<text[^>]*>\s*([^<]*?)\s*</text>", open("streak-light.svg").read())]
+    out["streak"] = (f"GitHub streak: {s[0]} total contributions ({s[2]}). Current streak: {s[5]} days ({s[4]}). "
+                     f"Longest streak: {s[6]} days ({s[8]}).")
+    return out
+
+
+def update_readme(texts):
+    with open("README.md") as file:
+        readme = file.read()
+    for name, text in texts.items():
+        readme, count = re.subn(rf'(<img src="{name}-light\.svg" alt=")[^"]*"', lambda m: m.group(1) + escape(text) + '"', readme)
+        if count != 1:
+            raise SystemExit(f"README has {count} images named {name}")
+    with open("README.md", "w") as file:
+        file.write(readme)
+
+
 def write(name, dark):
     light = dark
     for old, new in LIGHT.items():
@@ -134,3 +171,4 @@ if __name__ == "__main__":
     write("card", identity(data))
     for i, (name, *args) in enumerate(AI + OSS):
         write(name, row(i, *args, data))
+    update_readme(alts(data))

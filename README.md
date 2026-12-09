@@ -1,20 +1,28 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"><img src="banner-light.svg" alt="Clément Guyon-Buscher, Lead AI Engineer at LINAGORA and founder of iciArtisan" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="whoami: Clément Guyon-Buscher, Lead AI Engineer at LINAGORA in Paris, founder of iciArtisan, Unveel and Pinkall. Builds AI agents, MCP servers, RAG and on-device ML. Contributions, commits, pull requests and reviews over the last 12 months." width="100%"></picture>
 
+<p align="center"><samp>
+<a href="https://ici-artisan.fr">iciartisan</a> ·
+<a href="https://www.linkedin.com/in/clementg-ai-engineer">linkedin</a> ·
+<a href="https://github.com/linagora">linagora</a> ·
+<a href="https://twake.app">twake</a>
+</samp></p>
 
-I build AI agents and the apps around them at [LINAGORA](https://linagora.com): assistants on [Twake](https://twake.app), MCP servers, and the Matrix and mail stack they talk to. On the side, I run [iciArtisan](https://ici-artisan.fr).
+I lead AI at [LINAGORA](https://linagora.com), where I build [Twake Harness](https://github.com/linagora/twake-harness): a personal agent for every user of Twake, with memory, skills and consent per app. I also ship the chat apps it lives in, on [Matrix](https://matrix.org). The rest of the time, I run [iciArtisan](https://ici-artisan.fr) and build small AI tools that run on your own Mac.
 
-### About me
+### AI
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="about-dark.svg"><img src="about-light.svg" alt="Education: master's degree in computer science and software engineering. AI: Anthropic, OpenAI, LangGraph, MCP, RAG, MLX. Stack: TypeScript, React, Flutter, Dart, Python, Rust. Also: Matrix, LiveKit, WebRTC, JMAP. Languages: French, English." width="100%"></picture>
+<a href="https://github.com/linagora/twake-harness/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-harness-dark.svg"><img src="ai-harness-light.svg" alt="linagora/twake-harness: One personal AI agent per user across Mail, Calendar, Drive and Chat" width="100%"></picture></a>
+<a href="https://github.com/9clg6/oats"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-oats-dark.svg"><img src="ai-oats-light.svg" alt="9clg6/oats: Meeting notes for macOS: on-device transcription, speakers, summaries" width="100%"></picture></a>
+<a href="https://github.com/9clg6/nemotron-diar-mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-nemotron-dark.svg"><img src="ai-nemotron-light.svg" alt="9clg6/nemotron-diar-mlx: NVIDIA Nemotron diarization on Apple Silicon, ~140× real time" width="100%"></picture></a>
+<a href="https://github.com/9clg6/defluance"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-defluance-dark.svg"><img src="ai-defluance-light.svg" alt="9clg6/defluance: Specs and decisions as a graph for teams and agents: RAG + MCP" width="100%"></picture></a>
+<a href="https://github.com/9clg6/sync-claude-code-token-in-open-code"><picture><source media="(prefers-color-scheme: dark)" srcset="ai-token-dark.svg"><img src="ai-token-light.svg" alt="9clg6/sync-claude-code-token-in-open-code: Reuse your Claude Code login in OpenCode" width="100%"></picture></a>
 
 ### Open source
 
-<p>
-  <a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-twake-dark.svg"><img src="oss-twake-light.svg" alt="linagora/twake-on-matrix: merged pull requests" width="49%"></picture></a>
-  <a href="https://github.com/apache/james-project/pull/3249"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-james-dark.svg"><img src="oss-james-light.svg" alt="apache/james-project#3249: JMAP Web Push, VAPID and browser support" width="49%"></picture></a>
-  <a href="https://github.com/matrix-org/matrix-js-sdk/pull/5613"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-matrix-dark.svg"><img src="oss-matrix-light.svg" alt="matrix-org/matrix-js-sdk#5613: add CryptoApi.setDeviceBlocked" width="49%"></picture></a>
-  <a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: merged pull requests" width="49%"></picture></a>
-</p>
+<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix" width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix" width="100%"></picture></a>
+
+Also merged upstream: [Apache James #3249](https://github.com/apache/james-project/pull/3249) (JMAP Web Push), [matrix-js-sdk #5613](https://github.com/matrix-org/matrix-js-sdk/pull/5613) (`setDeviceBlocked`), [LinTO Meet #6](https://github.com/linto-ai/meet/pull/6) (LiveKit tokens for delegated users).
 
 ### Startups
 
@@ -24,14 +32,8 @@ I build AI agents and the apps around them at [LINAGORA](https://linagora.com): 
 
 ### Side projects
 
-- 🕸️ **[defluance](https://github.com/9clg6/defluance)**: specs, decisions and issues as one linked graph, for your team and your AI agents (RAG with cited answers, MCP server).
-- 🗣️ **[nemotron-diar-mlx](https://github.com/9clg6/nemotron-diar-mlx)**: NVIDIA Nemotron diarization on Apple Silicon, ~140× real time, offline and live.
 - 🦀 **[twake-chat-macos-rust](https://github.com/9clg6/twake-chat-macos-rust)**: native macOS client for Twake Chat, in Rust and GPUI.
 - 🎤 **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
 - 📝 **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
-
-### Activity
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="stats-dark.svg"><img src="stats-light.svg" alt="Last 12 months on GitHub: contributions, commits, pull requests and code reviews" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub contribution streak" width="100%"></picture>

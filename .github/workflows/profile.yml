@@ -1,4 +1,4 @@
-name: Refresh stats
+name: Refresh profile
 
 on:
   schedule:
@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: refresh-stats
+  group: refresh-profile
   cancel-in-progress: false
 
 jobs:
@@ -18,8 +18,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
-      - name: Render the stats
-        run: python3 scripts/stats.py
+      - name: Render the profile
+        run: python3 scripts/profile.py
         env:
           GH_TOKEN: ${{ secrets.STATS_TOKEN }}
       - name: Copy the streak card
@@ -29,6 +29,6 @@ jobs:
           git diff --quiet -- '*.svg' && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats-*.svg streak-*.svg
-          git commit -m "Refresh stats"
+          git add '*.svg'
+          git commit -m "Refresh profile"
           git push

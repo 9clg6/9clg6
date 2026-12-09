@@ -26,7 +26,8 @@ Also merged upstream: [Apache James #3249](https://github.com/apache/james-proje
 
 ### Startups
 
-- 👷 **[iciArtisan](https://ici-artisan.fr)**: find a handyman like you book a doctor. 470,000 handymen listed, 500 active users.
+<a href="https://ici-artisan.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="startup-iciartisan-dark.svg"><img src="startup-iciartisan-light.svg" alt="iciArtisan (ici-artisan.fr): find a handyman like you book a doctor. 442,654 artisans listed, 665 user accounts, 120 missions posted, 6,376 TikTok followers (Dec 2026)." width="100%"></picture></a>
+
 - 🧙 **[Unveel](https://www.unveel.fr/)**: describe the prospects you want, get a fresh list.
 - 🩷 **[Pinkall](https://www.pinkall.app/)**: live coach and statistics for cold and sales calls.
 

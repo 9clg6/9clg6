@@ -32,6 +32,11 @@ AI = [
     ("ai-defluance", f"{USER}/defluance", "Specs and decisions as a graph for teams and agents: RAG + MCP", "stars"),
     ("ai-token", f"{USER}/sync-claude-code-token-in-open-code", "Reuse your Claude Code login in OpenCode", "stars"),
 ]
+# iciArtisan is closed source and its database is private, so these are read by hand (date below).
+ICIARTISAN = {
+    "as_of": "Dec 2026",
+    "numbers": [(442_654, "artisans listed"), (665, "user accounts"), (120, "missions posted"), (6_376, "TikTok followers")],
+}
 OSS = [
     ("oss-space", "linagora/twake-space-chat", "Twake Chat for the web, React and Matrix", "merged"),
     ("oss-tom", "linagora/twake-on-matrix", "Twake Chat mobile, Flutter and Matrix", "merged"),
@@ -98,6 +103,25 @@ def identity(data):
     return svg(height, frame + "".join(rows), style)
 
 
+def startup():
+    numbers = ICIARTISAN["numbers"]
+    parts = [
+        f'<text x="24" y="34" font-size="15"><tspan fill="{LINK}" font-weight="600">iciArtisan</tspan>'
+        f'<tspan fill="{MUTED}" dx="10">ici-artisan.fr</tspan></text>',
+        f'<text x="24" y="56" font-size="12.5" fill="{MUTED}" style="font-family:{SANS}">'
+        "Find a handyman like you book a doctor. Subcontracting and missions for artisans, free.</text>",
+        f'<line x1="24" y1="74" x2="{WIDTH - 24}" y2="74" stroke="{LINE}"/>',
+    ]
+    col = (WIDTH - 48) / len(numbers)
+    for i, (value, label) in enumerate(numbers):
+        x = 24 + col * i
+        parts.append(f'<text x="{x}" y="110" font-size="22" font-weight="700" fill="{ACCENT}">{value:,}</text>'
+                     f'<text x="{x}" y="130" font-size="12" fill="{MUTED}">{label}</text>')
+    parts.append(f'<text x="{WIDTH - 24}" y="34" font-size="11" fill="{FAINT}" text-anchor="end">{ICIARTISAN["as_of"]}</text>')
+    frame = f'<rect x=".5" y=".5" width="{WIDTH - 1}" height="151" rx="10" fill="{BG}" stroke="{LINE}"/>'
+    return svg(152, frame + "".join(parts))
+
+
 def row(i, repo, blurb, metric, data):
     info = data[f"r{i}"]
     lang = (info["primaryLanguage"] or {}).get("name", "")
@@ -127,7 +151,8 @@ def alts(data):
         f'. Last 12 months on GitHub: {c["contributionCalendar"]["totalContributions"]:,} contributions, '
         f'{c["totalCommitContributions"]:,} commits, {c["totalPullRequestContributions"]:,} pull requests, '
         f'{c["totalPullRequestReviewContributions"]:,} code reviews.')
-    out = {"card": card}
+    out = {"card": card, "startup-iciartisan": "iciArtisan (ici-artisan.fr): find a handyman like you book a doctor. "
+           + ", ".join(f"{v:,} {label}" for v, label in ICIARTISAN["numbers"]) + f' ({ICIARTISAN["as_of"]}).'}
     for i, (name, repo, blurb, metric) in enumerate(AI + OSS):
         info = data[f"r{i}"]
         facts = [f"{repo}: {blurb}."]
@@ -169,6 +194,7 @@ if __name__ == "__main__":
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     data = fetch()
     write("card", identity(data))
+    write("startup-iciartisan", startup())
     for i, (name, *args) in enumerate(AI + OSS):
         write(name, row(i, *args, data))
     update_readme(alts(data))

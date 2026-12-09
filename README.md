@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: AI agents, MCP servers, RAG, on-device ML. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,204 contributions, 2,062 commits, 1,810 pull requests, 318 code reviews." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,204 contributions, 2,062 commits, 1,810 pull requests, 318 code reviews." width="100%"></picture>
 
 <p align="center"><samp>
 <a href="https://ici-artisan.fr">iciartisan</a> ·
@@ -7,7 +7,7 @@
 <a href="https://twake.app">twake</a>
 </samp></p>
 
-I lead AI at [LINAGORA](https://linagora.com), where I build [Twake Harness](https://github.com/linagora/twake-harness): a personal agent for every user of Twake, with memory, skills and consent per app. I also ship the chat apps it lives in, on [Matrix](https://matrix.org). The rest of the time, I run [iciArtisan](https://ici-artisan.fr) and build small AI tools that run on your own Mac.
+I build fully agentic tools with AI at their core: agentic workflows, AI processes, RAG pipelines and MCP servers. At [LINAGORA](https://linagora.com), that means [Twake Harness](https://github.com/linagora/twake-harness), a personal agent for every Twake user with memory, skills and consent per app, and the [Matrix](https://matrix.org) chat apps it lives in. On the side, I run [iciArtisan](https://ici-artisan.fr) and build AI tools that run on your own Mac.
 
 ### AI
 

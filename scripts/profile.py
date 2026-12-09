@@ -20,7 +20,7 @@ IDENTITY = [
     ("name", "Clément Guyon-Buscher"),
     ("role", "Lead AI Engineer · LINAGORA, Paris"),
     ("founder", "iciArtisan · Unveel · Pinkall"),
-    ("builds", "AI agents, MCP servers, RAG, on-device ML"),
+    ("builds", "agentic tools, AI workflows, RAG, MCP servers"),
     ("stack", "TypeScript · Python · LangGraph · React · Flutter · Rust"),
     ("speaks", "French · English"),
 ]

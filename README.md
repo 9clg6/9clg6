@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,522 contributions, 2,205 commits, 1,952 pull requests, 337 code reviews." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,582 contributions, 2,236 commits, 1,983 pull requests, 337 code reviews." width="100%"></picture>
 
 <p align="center"><samp>
 <a href="https://ici-artisan.fr">iciartisan</a> ·
@@ -19,8 +19,8 @@ I build fully agentic tools with AI at their core: agentic workflows, AI process
 
 ### Open source
 
-<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix. 1,274 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
-<a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix. 214 merged pull requests by 9clg6. Language: Dart." width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-space-chat/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-space-dark.svg"><img src="oss-space-light.svg" alt="linagora/twake-space-chat: Twake Chat for the web, React and Matrix. 1,297 merged pull requests by 9clg6. Language: TypeScript." width="100%"></picture></a>
+<a href="https://github.com/linagora/twake-on-matrix/pulls?q=is%3Apr+author%3A9clg6+is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="oss-tom-dark.svg"><img src="oss-tom-light.svg" alt="linagora/twake-on-matrix: Twake Chat mobile, Flutter and Matrix. 221 merged pull requests by 9clg6. Language: Dart." width="100%"></picture></a>
 
 Also merged upstream: [Apache James #3249](https://github.com/apache/james-project/pull/3249) (JMAP Web Push), [matrix-js-sdk #5613](https://github.com/matrix-org/matrix-js-sdk/pull/5613) (`setDeviceBlocked`), [LinTO Meet #6](https://github.com/linto-ai/meet/pull/6) (LiveKit tokens for delegated users).
 
@@ -37,4 +37,4 @@ Also merged upstream: [Apache James #3249](https://github.com/apache/james-proje
 - 🎤 **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
 - 📝 **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 5,866 total contributions (Jan 28, 2021 - Present). Current streak: 2 days (Dec 13 - Dec 14). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 5,926 total contributions (Jan 28, 2021 - Present). Current streak: 3 days (Dec 13 - Dec 15). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>

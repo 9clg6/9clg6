@@ -37,4 +37,4 @@ Also merged upstream: [Apache James #3249](https://github.com/apache/james-proje
 - 🎤 **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
 - 📝 **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 6,148 total contributions (Jan 28, 2021 - Present). Current streak: 6 days (Dec 13 - Dec 18). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 6,148 total contributions (Jan 28, 2021 - Present). Current streak: 0 days (Dec 20). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>

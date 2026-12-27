@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,913 contributions, 2,356 commits, 2,096 pull requests, 357 code reviews." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="card-dark.svg"><img src="card-light.svg" alt="Name: Clément Guyon-Buscher. Role: Lead AI Engineer · LINAGORA, Paris. Founder: iciArtisan · Unveel · Pinkall. Builds: agentic tools, AI workflows, RAG, MCP servers. Stack: TypeScript · Python · LangGraph · React · Flutter · Rust. Speaks: French · English. Last 12 months on GitHub: 5,927 contributions, 2,356 commits, 2,106 pull requests, 357 code reviews." width="100%"></picture>
 
 <p align="center"><samp>
 <a href="https://ici-artisan.fr">iciartisan</a> ·
@@ -37,4 +37,4 @@ Also merged upstream: [Apache James #3249](https://github.com/apache/james-proje
 - 🎤 **[iciTranscript](https://github.com/9clg6/iciTranscript)**: live transcription, translation and meeting notes.
 - 📝 **[Beedle](https://github.com/9clg6/Beedle)**: turns your screenshots into notes you review later.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 6,260 total contributions (Jan 28, 2021 - Present). Current streak: 0 days (Dec 26). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="streak-dark.svg"><img src="streak-light.svg" alt="GitHub streak: 6,274 total contributions (Jan 28, 2021 - Present). Current streak: 2 days (Dec 26 - Dec 27). Longest streak: 41 days (Oct 26 - Dec 5)." width="100%"></picture>
